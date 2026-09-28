@@ -1,0 +1,48 @@
+```dockerignore
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+notebooks/
+
+# Raw datasets
+data/
+
+# Git
+.git/
+.gitignore
+
+# VS Code
+.vscode/
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Docker files
+.dockerignore
+
+# Temporary files
+*.tmp
+*.bak
+```
